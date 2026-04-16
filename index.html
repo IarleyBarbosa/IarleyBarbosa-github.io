@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <header>
+        <title>Pizzaria</title>        
+    </header>
+    
+
+
+</head>
+<body>
+
+    <form class="Pizzaria">
+        <fieldset>
+
+            <label for="id_nome">
+                <input type="text"
+                id="id_nome"
+                placeholder="Nome souza da silva"
+                required>
+            </label>
+            <br><br><br>
+
+            <fieldset>
+                <legend>Escolha os ingrendientes para sua pizza</legend>
+
+                <label for="queijo">Queijo
+                    <input type="checkbox"
+                    value="queijo">
+                </label>
+
+                <label for="pproni">Peperoni
+                    <input type="checkbox"
+                    value="pproni">
+                </label>
+
+                <label for="frango">Frango
+                    <input type="checkbox"
+                    value="Frango">
+
+                </label>
+
+            </fieldset>
+
+            <br><br>
+
+            <fieldset>
+                <legend>Tamanho</legend>
+
+                <label for="Efr">Esfirra
+                    <input type="radio"
+                        name="radio_s"
+                        value="Efr">
+                </label>
+
+                <label for="pqn">Pequena
+                    <input type="radio"
+                        name="radio_s"
+                        value="pqn">
+                </label>
+
+                <label for="cmn">Comum
+                    <input type="radio"
+                        name="radio_s"
+                        value="cmn">
+                </label>
+
+                <label for="fml">Família
+                    <input type="radio"
+                        name="radio_s"
+                        value="fml">
+                </label>
+
+            </fieldset>
+
+            <br><br>
+
+            <fieldset>
+                <legend>Escolha o tipo de massa</legend>
+
+                <select name="massa" id="id_massa">
+                    <option selected disabled>Escolha um tipo de massa</option>
+
+                    <optgroup label="massa 1">
+                        <option value="a">a</option>
+                    </optgroup>
+
+                    <optgroup label="massa 2">
+                        <option value="b">b</option>
+                    </optgroup>
+
+                </select>
+            </fieldset>
+
+            <br><br>
+
+            <label id="id_edrc">
+                <input type="text"
+                id="id_endrc"
+                placeholder="Rua dos bobos, N°0. "
+                required>
+            </label>
+
+        </fieldset>
+
+            <button onclick="alert('Sua Pizza está à caminho!')" type="submit">Confirmar</button>
+
+            <button type="reset">Cancelar</button>        
+    </form>
+
+
+</body>
+</html>
